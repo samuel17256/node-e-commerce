@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "pId": "1",
+      "name": "Laptop",
+      "price": 9000,
+      "description": "A high-performance laptop suitable for all your computing needs."
+    },
+    {
+      "pId": "2",
+      "name": "Smartphone",
+      "price": 6000,
+      "description": "A sleek smartphone with the latest features and a stunning display."
+    },
+    {
+      "pId": "3",
+      "name": "Smart watch",
+      "price": 5000,
+      "description": "smart watch are good"
+    },
+    {
+      "pId": "4",
+      "name": "Bag",
+      "price": 7000,
+      "description": "A bag for you to slay"
+    },
+    {
+      "prid": "5",
+      "name": "Banana",
+      "description": "banana is sweet",
+      "price": 300
+    },
+    {
+      "prid": "6",
+      "name": "Biscuits",
+      "description": "is for children",
+      "price": 50
+    }
+  ]
+}
