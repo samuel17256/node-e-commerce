@@ -22,11 +22,11 @@ function shopClient() {
   console.log("\nWelcome to the E-Commerce Shop!");
   if (!isLogIn && !isAdmin) {
     if (userData.users.length === 0) {
-      console.log("1. Register a user");
+      console.log("1. User registration");
     } else {
-      console.log("1. Login as user");
+      console.log("1. User login");
     }
-    console.log("2. Login as Admin");
+    console.log("2. Admin login");
     displayProducts();
     rl.question("\nchoose an option to proceed: ", (choice) => {
       if (userData.users.length === 0 && choice === "1") {
@@ -327,7 +327,7 @@ function buyProduct() {
 }
 
 function seeAllOrders() {
-  console.log("\nOrder products");
+  console.log("\nOrdered products");
   ordersData.orders.forEach((o) => {
     console.log(
       `Name: ${o.productName} | Price: ${o.productPrice} | Status: ${o.status}`
@@ -337,15 +337,11 @@ function seeAllOrders() {
 }
 
 function productBought() {
-  console.log("\n This products has been approved to buy");
-  //   const product = ordersData.orders.find((p) => p.status === "approved");
-
-  //   if (!product) {
-  //     console.log("no product found");
-  //     shopClient();
-  //   }
+  console.log("\n This product(s) has been bought..");
   ordersData.orders.forEach((p) => {
-    console.log(`Name: ${p.productName} | price: ${p.productPrice}`);
+    if(p.status === "approved"){
+      console.log(`Name: ${p.productName}`)
+    }
   });
   shopClient();
 }
